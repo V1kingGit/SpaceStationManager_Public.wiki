@@ -6,3 +6,5 @@
 
 * Do the above steps
 * Disable all UI
+* Disable Audio Listener component from camera
+

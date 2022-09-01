@@ -3,3 +3,4 @@
 * Deactivate Transmission in CanvasStatic
 * Deactivate PauseMenu in CanvasStatic
 * Deactivate EmbarkShip
+* Deactive AICameraMovement

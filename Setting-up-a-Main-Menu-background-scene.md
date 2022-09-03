@@ -5,6 +5,6 @@
 * Deactivate EmbarkShip
 * Remove AICameraMovement from Viewpoint
 * Set Cinemachine composer settings:
-> Unlimited soft zone: true
-> X damping: 20
-> Y damping: 20
+  * Unlimited soft zone: true
+  * X damping: 20
+  * Y damping: 20

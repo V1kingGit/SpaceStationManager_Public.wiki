@@ -1,5 +1,5 @@
 * Put CanvasGroups on all UI, with alpha 0, not interactable
-* Tick "DisableTimeControl" on TimeManager
+* Tick "DisableTimeControls" on TimeManager
 * Deactivate Transmission in CanvasStatic
 * Deactivate PauseMenu in CanvasStatic
 * Deactivate EmbarkShip

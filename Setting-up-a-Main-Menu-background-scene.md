@@ -4,6 +4,7 @@
 * Deactivate PauseMenu in CanvasStatic
 * Deactivate EmbarkShip
 * Remove AICameraMovement from Viewpoint
+* Remove CinematicManager
 * Set Cinemachine composer settings:
   * Unlimited soft zone: true
   * X damping: 20
